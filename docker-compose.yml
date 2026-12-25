@@ -1,6 +1,6 @@
 version : "3.3"
 services :
   web :
-     image : "vinaygawade00007/notes-app:latest"
+     image : "vinaygawade00007/notes-apps:latest"
      ports :
          - "8000:8000"
